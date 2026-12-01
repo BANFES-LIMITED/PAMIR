@@ -1,0 +1,4 @@
+pamir_models/
+*.wav
+__pycache__/
+.venv/
