@@ -878,6 +878,6 @@ Developed by Abdul Razaq Vahidi, Murtaza Akbari & BANFES AI Research & Developme
 
 BANFES Limited © 2026
 
-*Bringing Persian (Dari) to the Future of Artificial Intelligence.*
+* :heart: Bringing Persian (Dari) to the Future of Artificial Intelligence.*
 
 </div>
